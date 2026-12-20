@@ -1,0 +1,12 @@
+agent,replans_median,total_expansions_median,total_cell_checks_median
+D* Lite,44.0,11280.0,4715672.0
+Repeated A*,43.0,72052.0,9232409.5
+Repeated Lazy Theta*,7.0,986.0,580954.0
+RRT-Connect replanning,5.0,37.0,631887.0
+RTAA* L=10,0.0,191.0,413237.5
+RTAA* L=100,2.0,983.0,515646.0
+RTAA* L=1000,5.0,4518.5,1002099.0
+LSS-LRTA* L=10,0.0,185.0,644870.5
+LSS-LRTA* L=100,2.0,942.0,1210596.0
+LSS-LRTA* L=1000,5.0,4240.0,2733048.0
+VFH,0.0,1716.0,436334.0

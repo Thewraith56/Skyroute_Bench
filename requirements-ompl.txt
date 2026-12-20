@@ -1,0 +1,11 @@
+# OMPL experiments (ompl_reference, ompl_planners, ompl_prm_amortised): a separate Python 3.12
+# (OMPL 1.7.0 has no 3.13 wheels and no Windows build). Create it with uv, see notebooks/README.md.
+ompl==1.7.0
+numpy>=1.24,<3
+numba>=0.59,<1
+scipy>=1.10,<2
+pandas>=1.5,<4
+pyyaml>=6,<7
+matplotlib>=3.6,<4
+scikit-learn>=1.2,<2
+# ompl_cross_version uses OMPL 2.x instead (pip install ompl, any Python with wheels, e.g. 3.13).

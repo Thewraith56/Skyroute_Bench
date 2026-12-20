@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skyroute"
+version = "1.0.0"
+description = "SkyRoute Bench: benchmarking 3D path planners for drones in cities"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24,<3",
+    "numba>=0.59,<1",
+    "scipy>=1.10,<2",
+    "pandas>=1.5,<4",
+    "matplotlib>=3.6,<4",
+    "pyyaml>=6.0,<7",
+    "scikit-learn>=1.2,<2",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+skyroute = "skyroute.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["skyroute*"]
+
+[tool.setuptools.package-data]
+skyroute = ["data/*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

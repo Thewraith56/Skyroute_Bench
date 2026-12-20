@@ -1,0 +1,18 @@
+# environments and build output
+.venv/
+venv/
+*.egg-info/
+build/
+
+# Python and numba caches
+__pycache__/
+*.py[cod]
+*.nbi
+*.nbc
+.pytest_cache/
+
+# build output
+dist/
+
+# notebook and CLI output (published results live in results/)
+runs/

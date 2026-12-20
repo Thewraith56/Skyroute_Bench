@@ -1,0 +1,79 @@
+# SkyRoute Bench: the one configuration for every experiment.
+# Changing a value changes the benchmark; the published results use exactly these values.
+
+world:
+  size_xy_m: 300
+  floor_m: 5
+  ceiling_m: 120
+  clearance_m: 2.0          # building inflation
+  block_size_m: [30, 40]    # sampled per map
+  street_width_m: [15, 20]  # sampled per map
+  lots_per_block: [1, 4]
+  height_clip_m: [5, 250]
+
+sweep:
+  density: [0.2, 0.4, 0.6]           # fraction of lots built
+  mean_height_m: [30, 60]
+  height_cv: [0.0, 0.5, 1.0]
+  seeds_per_type: 3                   # 18 city types x 3 = 54 maps
+
+grid:
+  voxel_m: 3.0
+  voxel_m_fine: 2.0                   # grid resolution check only
+
+queries:
+  per_map: 30
+  strata_m: {short: [50, 120], medium: [120, 250], long: [250, 1000]}
+  per_stratum: 10
+  street_level_fraction: 0.5          # half of the start/goal points at 5-20 m altitude
+
+planners:
+  weighted_astar_w: 1.5
+  cap_seconds: 10                     # shared cap for every grid / Field D* search (wall-clock time)
+  wall_clock_cap: true                # false (or `skyroute run --no-time-cap`) lifts it; the expansion cap stays
+  cap_expansions: 2000000
+  rrt_range_m: 10
+  rrtc_seeds: 5
+  anytime_budgets_s: [0.5, 2.0, 5.0]  # informed RRT* and OMPL time budgets
+  anytime_seeds: 3
+  bitstar_batch: 100
+  cost_2p5d: {climb_weight: 2.0, descent_weight: 1.0}   # 2.5D A*, Field D* climb cost
+
+map_free:
+  sensor_ranges_m: [20, 40, 80]
+  n_rays: 512
+  max_path_factor: 3.0                # fail if the executed path exceeds 3x the reference
+  check_queries: 20                   # D* Lite vs repeated A* identity check
+  lookaheads: [10, 100, 1000]         # RTAA* and LSS-LRTA*
+  rrt_connect_replan_budget_s: 0.1
+  rrt_connect_replan_max_fails: 50
+
+ompl:
+  delta_m: 0.10                       # extra inflation of the OMPL state checker
+  resolution_m: 0.19                  # edge resolution, identical for every OMPL planner (< 2 x delta)
+  check_matched_cap_s: 60             # cap for the check-matched runs
+  check_matched_queries_per_map: 10   # q00-q09 of the seed-0 map of each city type
+  reference_budget_s: 60              # EIT* / BIT* reference runs
+  reference_seed_check_mod: 10        # ~10% of queries (hash-selected) get 2 extra EIT* seeds
+  fmt_ladder: [250, 500, 1000, 2000, 4000, 8000, 16000, 32000, 64000]
+  prm_query_cap_s: 5.0
+  cross_version_queries_per_map: 10   # OMPL 2.0.3 runs: q00-q09
+  cross_version_informed_maps: 30     # OMPL 2.0.3 Informed RRT*: first 2 queries of 30 maps
+  cross_version_informed_queries: 2
+
+reference:
+  visgraph_spacing_m: 2.0             # edge-node spacing of the reference visibility graph
+  check_spacing_m: 0.5                # independent check on the seed-0 maps
+
+clearance_matched:
+  maps: seed0                         # the seed-0 map of each city type (18 maps), all 30 queries
+  targets_m: {raw: 4.55982, shortcut: 4.381109}      # Lazy Theta* median clearance (plain, + shortcut)
+  inflations_m:                        # calibrated per budget (calibration run), within 0.1 m
+    raw: {"0.5": 3.3859725867334185, "2.0": 3.6483831396922035, "5.0": 3.82490127391151}
+    shortcut: {"0.5": 3.2592700307537257, "2.0": 3.5397935437018, "5.0": 3.5557513152697258}
+
+gcs:
+  max_box_xy_cells: 10                # boxes at most 30 m wide in x and y
+  max_rounded_paths: 200
+  max_rounding_trials: 2000
+  solver: clarabel

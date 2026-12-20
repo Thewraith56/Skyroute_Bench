@@ -1,0 +1,9 @@
+# Core (Python 3.10 to 3.13). On Python 3.13 pip resolves numba >= 0.61 (skyroute check-env enforces it).
+numpy>=1.24,<3
+numba>=0.59,<1
+scipy>=1.10,<2
+pandas>=1.5,<4
+matplotlib>=3.6,<4
+pyyaml>=6.0,<7
+scikit-learn>=1.2,<2
+pytest>=7

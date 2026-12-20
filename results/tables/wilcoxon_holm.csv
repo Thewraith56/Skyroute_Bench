@@ -1,0 +1,12 @@
+comparison,n_pairs,median_a_over_b,share_a_shorter,p_raw,note,p_holm,significant_0.05
+Lazy Theta* vs A* (raw lengths),1620,0.936822196837481,0.9993827160493827,4.045010556234141e-266,"all 1,620 queries",4.449511611857555e-265,True
+Lazy Theta* + shortcut vs our informed RRT* 0.5 s + shortcut (standard inflation),1620,1.0032797143856897,0.2858024691358025,4.9741491198929224e-98,"all 1,620 queries",3.481904383925046e-97,True
+Lazy Theta* + shortcut vs our informed RRT* 2 s + shortcut (standard inflation),1620,1.0066889567024626,0.1111111111111111,1.9386250485481647e-232,"all 1,620 queries",1.7447625436933483e-231,True
+Lazy Theta* + shortcut vs our informed RRT* 5 s + shortcut (standard inflation),1620,1.0077032699823578,0.07654320987654321,1.7387130624121333e-249,"all 1,620 queries",1.7387130624121334e-248,True
+Lazy Theta* + shortcut vs our informed RRT* 0.5 s + shortcut (matched clearance),536,0.9990933960929056,0.5652985074626866,0.00558518339740295,18 seed-0 maps x 30 queries; RRT* box inflation calibrated so its median clearance matches,0.0111703667948059,True
+Lazy Theta* + shortcut vs our informed RRT* 2 s + shortcut (matched clearance),533,1.0008370519041057,0.4371482176360225,3.2115283795458226e-07,18 seed-0 maps x 30 queries; RRT* box inflation calibrated so its median clearance matches,9.634585138637467e-07,True
+Lazy Theta* + shortcut vs our informed RRT* 5 s + shortcut (matched clearance),533,1.001501183351518,0.34709193245778613,2.774727923400269e-23,18 seed-0 maps x 30 queries; RRT* box inflation calibrated so its median clearance matches,1.1098911693601076e-22,True
+OMPL BIT* 5 s vs our informed RRT* at the same state checks (raw),1497,0.9903852396633619,0.6746826987307949,5.314364894714484e-84,reverse match; queries where both had a path,3.1886189368286906e-83,True
+OMPL ABIT* 5 s vs our informed RRT* at the same state checks (raw),1401,0.9797220028160465,0.755174875089222,8.579510405670363e-136,reverse match; queries where both had a path,6.86360832453629e-135,True
+OMPL AIT* 5 s vs our informed RRT* at the same state checks (raw),21,0.9807598883592578,0.6666666666666666,0.014165878295898438,reverse match; queries where both had a path,0.014165878295898438,True
+OMPL EIT* 5 s vs our informed RRT* at the same state checks (raw),365,0.9662914413303217,0.7589041095890411,1.9324671973080792e-35,reverse match; queries where both had a path,9.662335986540396e-35,True

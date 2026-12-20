@@ -1,0 +1,3 @@
+# GCS experiment: Drake (Linux / WSL only; no Windows build). Uses the open-source solvers
+# bundled with Drake (Clarabel); no MOSEK licence needed.
+drake>=1.60

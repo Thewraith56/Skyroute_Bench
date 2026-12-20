@@ -1,0 +1,29 @@
+experiment,planner,runs_compared,success_identical,length_identical_1e-9,expansions_identical,result
+full_map_grid,ara,60,1.0,1.0,1.0,IDENTICAL
+full_map_grid,astar,60,1.0,1.0,1.0,IDENTICAL
+full_map_grid,astar25,60,1.0,1.0,1.0,IDENTICAL
+full_map_grid,jps3d,60,1.0,1.0,1.0,IDENTICAL
+full_map_grid,lazy_theta,60,1.0,1.0,1.0,IDENTICAL
+full_map_grid,theta,60,1.0,1.0,1.0,IDENTICAL
+full_map_grid,wastar,60,1.0,1.0,1.0,IDENTICAL
+full_map_field_dstar,field_dstar,60,0.95,0.95,0.95,DIFFERENT
+full_map_field_dstar,field_dstar_climb,60,0.9666666666666667,0.9666666666666667,0.9666666666666667,DIFFERENT
+full_map_rrt_connect,rrt_connect,300,1.0,1.0,1.0,IDENTICAL
+map_free_agents,dstar_lite,180,1.0,1.0,1.0,IDENTICAL
+map_free_agents,lss_lrta_L10,180,1.0,1.0,1.0,IDENTICAL
+map_free_agents,lss_lrta_L100,180,1.0,1.0,1.0,IDENTICAL
+map_free_agents,lss_lrta_L1000,180,1.0,1.0,1.0,IDENTICAL
+map_free_agents,repeated_astar,180,1.0,1.0,1.0,IDENTICAL
+map_free_agents,repeated_lazy_theta,180,1.0,1.0,1.0,IDENTICAL
+map_free_agents,rtaa_L10,180,1.0,1.0,1.0,IDENTICAL
+map_free_agents,rtaa_L100,180,1.0,1.0,1.0,IDENTICAL
+map_free_agents,rtaa_L1000,180,1.0,1.0,1.0,IDENTICAL
+map_free_agents,vfh,180,1.0,1.0,1.0,IDENTICAL
+map_free_dstar_check,astar_replan,60,1.0,1.0,1.0,IDENTICAL
+map_free_dstar_check,dstar_lite,60,1.0,1.0,1.0,IDENTICAL
+grid_resolution,astar_2m,30,1.0,1.0,1.0,IDENTICAL
+grid_resolution,lazy_theta_2m,30,1.0,1.0,1.0,IDENTICAL
+informed_rrt_star_replay,informed_rrt_star (iteration-capped replay),540,1.0,1.0,1.0,IDENTICAL
+visibility_graph_reference,visibility graph 2 m + refinement,60,1.0,1.0,1.0,IDENTICAL
+full_map_field_dstar (no wall-clock cap),field_dstar,60,1.0,1.0,1.0,IDENTICAL
+full_map_field_dstar (no wall-clock cap),field_dstar_climb,60,1.0,1.0,1.0,IDENTICAL

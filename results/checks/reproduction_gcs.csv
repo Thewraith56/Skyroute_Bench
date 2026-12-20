@@ -1,0 +1,3 @@
+experiment,planner,queries,new_valid,new_invalid_paths_returned,stored_valid,median_new_over_stored,share_within_stored_seed_range_pm2pct
+gcs,gcs,30,1.0,0,1.0,1.0,1.0
+gcs,gcs + shortcut,30,1.0,0,1.0,1.0,1.0

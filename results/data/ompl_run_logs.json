@@ -1,0 +1,152 @@
+[
+ {
+  "experiment": "ompl_planners",
+  "shard": 0,
+  "items_run": 270,
+  "retried": 0,
+  "failed_after_retry": 0,
+  "worker_exit_crashes": 4,
+  "seconds": 23232,
+  "note": ""
+ },
+ {
+  "experiment": "ompl_planners",
+  "shard": 1,
+  "items_run": 270,
+  "retried": 0,
+  "failed_after_retry": 0,
+  "worker_exit_crashes": 4,
+  "seconds": 22330,
+  "note": ""
+ },
+ {
+  "experiment": "ompl_planners",
+  "shard": 2,
+  "items_run": 270,
+  "retried": 0,
+  "failed_after_retry": 0,
+  "worker_exit_crashes": 4,
+  "seconds": 22959,
+  "note": ""
+ },
+ {
+  "experiment": "ompl_planners",
+  "shard": 3,
+  "items_run": 270,
+  "retried": 0,
+  "failed_after_retry": 0,
+  "worker_exit_crashes": 4,
+  "seconds": 22424,
+  "note": ""
+ },
+ {
+  "experiment": "ompl_planners",
+  "shard": 4,
+  "items_run": 270,
+  "retried": 0,
+  "failed_after_retry": 0,
+  "worker_exit_crashes": 4,
+  "seconds": 22624,
+  "note": ""
+ },
+ {
+  "experiment": "ompl_planners",
+  "shard": 5,
+  "items_run": 270,
+  "retried": 0,
+  "failed_after_retry": 0,
+  "worker_exit_crashes": 4,
+  "seconds": 23777,
+  "note": ""
+ },
+ {
+  "experiment": "ompl_prm_amortised",
+  "shard": 0,
+  "items_run": 261,
+  "retried": 0,
+  "failed_after_retry": 0,
+  "worker_exit_crashes": 4,
+  "seconds": 13406,
+  "note": "prm items are roadmap jobs; 3 jobs were rerun after a laptop sleep (counted once in the final data)"
+ },
+ {
+  "experiment": "ompl_reference",
+  "shard": 0,
+  "items_run": 210,
+  "retried": 0,
+  "failed_after_retry": 0,
+  "worker_exit_crashes": 4,
+  "seconds": 7268,
+  "note": ""
+ },
+ {
+  "experiment": "ompl_reference",
+  "shard": 1,
+  "items_run": 210,
+  "retried": 0,
+  "failed_after_retry": 0,
+  "worker_exit_crashes": 4,
+  "seconds": 7077,
+  "note": ""
+ },
+ {
+  "experiment": "ompl_reference",
+  "shard": 2,
+  "items_run": 200,
+  "retried": 0,
+  "failed_after_retry": 0,
+  "worker_exit_crashes": 4,
+  "seconds": 6837,
+  "note": ""
+ },
+ {
+  "experiment": "ompl_reference",
+  "shard": 3,
+  "items_run": 200,
+  "retried": 0,
+  "failed_after_retry": 0,
+  "worker_exit_crashes": 4,
+  "seconds": 6603,
+  "note": ""
+ },
+ {
+  "experiment": "ompl_reference",
+  "shard": 4,
+  "items_run": 200,
+  "retried": 0,
+  "failed_after_retry": 0,
+  "worker_exit_crashes": 4,
+  "seconds": 7106,
+  "note": ""
+ },
+ {
+  "experiment": "ompl_reference",
+  "shard": 5,
+  "items_run": 200,
+  "retried": 0,
+  "failed_after_retry": 0,
+  "worker_exit_crashes": 4,
+  "seconds": 6721,
+  "note": ""
+ },
+ {
+  "experiment": "ompl_reference",
+  "shard": 6,
+  "items_run": 200,
+  "retried": 0,
+  "failed_after_retry": 0,
+  "worker_exit_crashes": 4,
+  "seconds": 6707,
+  "note": ""
+ },
+ {
+  "experiment": "ompl_reference",
+  "shard": 7,
+  "items_run": 200,
+  "retried": 0,
+  "failed_after_retry": 0,
+  "worker_exit_crashes": 4,
+  "seconds": 7052,
+  "note": ""
+ }
+]
